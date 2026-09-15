@@ -20,7 +20,7 @@ The complete implementation, generated summaries, results, model-selection proce
 ```text
 HEAL-Summ-lite/
 ├── README.md
-├── HEAL-Summ-lite.ipynb
+├── Heal-Summ-Lite.ipynb
 └── articles/
     ├── article_1.txt
     ├── article_2.txt
