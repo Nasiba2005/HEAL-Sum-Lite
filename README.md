@@ -1,4 +1,4 @@
-# HEAL-Summ-lite
+# HEAL-Summ-Lite
 
 A lightweight local pipeline for summarizing health-related texts using Llama 3.2 3B and performing simple automated quality checks.
 ## Overview
@@ -18,7 +18,7 @@ The complete implementation, generated summaries, results, model-selection proce
 ## Project Structure
 
 ```text
-HEAL-Summ-lite/
+HEAL-Summ-Lite/
 ├── README.md
 ├── Heal-Summ-Lite.ipynb
 └── articles/
@@ -57,7 +57,7 @@ ollama pull llama3.2
 pip install ollama textstat pandas
 ```
 
-3. Open `HEAL-Summ-lite.ipynb` in Jupyter Notebook.
+3. Open `HEAL-Summ-Lite.ipynb` in Jupyter Notebook.
 
 4. Make sure the five source `.txt` files are located inside the `articles` folder.
 
