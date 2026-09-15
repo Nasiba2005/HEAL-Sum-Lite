@@ -77,3 +77,14 @@ A summary is marked for human review if it fails the length requirement or trigg
 
 In the final run, all five generated summaries were within the required 120–180 word range and passed the numeric risk check. The complete summaries, readability scores, and evaluation table are available in `Heal-Summ-Lite.ipynb`.
 
+## AI Tool Usage
+
+ChatGPT was used as a learning and development support tool during this assessment. It assisted with understanding Python and NLP concepts, discussing implementation approaches, troubleshooting errors, and parts of the Python code.
+
+ChatGPT was also used to help organize, structure, and edit the final notebook documentation and Markdown presentation.
+
+I reviewed, ran, and tested the implementation locally. The source articles were collected and cleaned by me, and I independently researched and tested the local LLMs, compared their outputs and performance, selected the final model, and manually validated the generated summaries against the original articles.
+
+All experiments and final results were produced locally on my computer and reviewed by me.
+
+
