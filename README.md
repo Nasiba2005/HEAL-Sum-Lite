@@ -13,3 +13,20 @@ Each generated summary is evaluated using:
 - a human-review rule.
 
 The complete implementation, generated summaries, results, model-selection process, validation, failure case, and development discussion are available in `Heal-Summ-Lite.ipynb`.
+
+
+## Project Structure
+
+```text
+HEAL-Summ-lite/
+├── README.md
+├── HEAL-Summ-lite.ipynb
+└── articles/
+    ├── article_1.txt
+    ├── article_2.txt
+    ├── article_3.txt
+    ├── article_4.txt
+    └── article_5.txt
+```
+
+The `articles` folder contains the five cleaned source texts used as input. The Jupyter Notebook contains the complete summarization pipeline, quality checks, generated summaries, and final results.
