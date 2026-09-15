@@ -30,3 +30,50 @@ HEAL-Summ-lite/
 ```
 
 The `articles` folder contains the five cleaned source texts used as input. The Jupyter Notebook contains the complete summarization pipeline, quality checks, generated summaries, and final results.
+
+## Requirements
+
+The project was developed and tested locally using:
+
+- Python
+- Jupyter Notebook
+- Ollama
+- Llama 3.2 3B
+- `ollama` Python package
+- `textstat`
+- `pandas`
+
+## How to Run
+
+1. Install Ollama and download the Llama 3.2 model:
+
+```bash
+ollama pull llama3.2
+```
+
+2. Install the required Python packages:
+
+```bash
+pip install ollama textstat pandas
+```
+
+3. Open `HEAL-Summ-lite.ipynb` in Jupyter Notebook.
+
+4. Make sure the five source `.txt` files are located inside the `articles` folder.
+
+5. Run the notebook cells. The pipeline will generate summaries locally using Llama 3.2 and display the summaries and final quality-check table.
+
+## Quality Checks
+
+The pipeline includes three automatic quality checks:
+
+- **Length check:** verifies that each summary contains 120–180 words.
+- **Readability:** calculates the Flesch-Kincaid Grade Level (FKGL) using `textstat`.
+- **Numeric risk heuristic:** flags a summary if it contains a numerical value that does not appear in the original article.
+
+A summary is marked for human review if it fails the length requirement or triggers the numeric risk heuristic.
+
+## Results
+
+In the final run, all five generated summaries were within the required 120–180 word range and passed the numeric risk check. The complete summaries, readability scores, and evaluation table are available in `Heal-Summ-Lite.ipynb`.
+
